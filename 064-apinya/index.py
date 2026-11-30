@@ -1,4 +1,4 @@
-from Flask import Flask,render_template_string, abort
+from flask import Flask,render_template_string, abort
 app = Flask(__name__)
 
 PAGE = """
