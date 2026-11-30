@@ -12,7 +12,7 @@ PAGE = """
 </head>
 <body>
     
-    <h1>saat pai samachik deksomburn</h1>
+    <h1>saatpaisamachik fan chompoo</h1>
 
 </body>
 </html>
