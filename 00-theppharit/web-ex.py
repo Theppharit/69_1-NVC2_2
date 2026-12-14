@@ -122,7 +122,7 @@ footer {
         <a href="#home">หน้าแรก</a>
         <a href="#about">เกี่ยวกับเรา</a>
         <a href="#services">บริการ</a>
-        <a href="#contact">ติดต่อเรา</a>
+        <a href="class="logo"">ติดต่อเรา</a>
     </div>
 </nav>
 
