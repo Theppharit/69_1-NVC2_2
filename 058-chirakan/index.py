@@ -1,8 +1,7 @@
-from flask import flask ,render_template_string,abort
-app=Flask(__name__)
+from flask import Flask, render_template_string, abort
+app = Flask(__name__)
 
 PAGE = """
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -11,17 +10,15 @@ PAGE = """
     <title>Document</title>
 </head>
 <body>
-    
-<h1>Hello, World!</h1>
-
+    <h1>Hello, World!
+    </h1>
 </body>
 </html>
-
-"""
-
-@app.route("/")
+ """
+ 
+ @app.route("/")
 def index():
-    return render_template_string(PAGE)
+  return render_template_string(PAGE)
 
-    if __name__ == "__main__":
-    app.run(debug=True)
+if __name__ == "__main__":
+  app.run(debug=True)
