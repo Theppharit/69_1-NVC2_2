@@ -1,5 +1,5 @@
-from flask import flask ,render_template_string,abort
-app=Flask(__name__)
+from flask import Flask,app ,render_tempiate_string,abort,render_template_string
+app = Flask(__name__)
 
 PAGE = """
 
