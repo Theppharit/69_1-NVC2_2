@@ -12,4 +12,4 @@ print(class2_1[3])
 
 number = "9876543210"
 
-print(number[5])DE
+print(number[5])
