@@ -1,5 +1,5 @@
 from flask import Flask, render_template_string, abort
-app = Flask(__name__)
+app=Flask(__name__)
 
 PAGE = """
 
@@ -11,8 +11,8 @@ PAGE = """
     <title>Document</title>
 </head>
 <body>
-    
-    <h1>chompoo kiki fan somburn</h1>
+
+    <h1>Hello, World!</h1>
 
 </body>
 </html>
