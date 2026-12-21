@@ -12,6 +12,8 @@ PAGE = """
 </head>
 <body>
     <H1>HELLO WORLD!</H1>
+    <H2>I want to sleep with nuggets</H2>
+    <H2>how am I earn money from blinks my eyes</H2>
 </body>
 </html>
 
