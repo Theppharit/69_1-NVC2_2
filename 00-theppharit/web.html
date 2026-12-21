@@ -5,11 +5,56 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
 </head>
+<style>
 
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: "Sarabun", tahoma, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* เมนูด้านบน */
+nav {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   background-color: #333333;
+   padding: 1rem 2rem;
+   position: sticky;
+   top: 0;
+   z-index: 1000;
+}
+
+nav .logo {
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+nav div {
+    display: flex;
+    gap: 1rem;
+}
+
+nav a {
+    color: #d5d5d5;
+    text-decoration: none;
+    margn left: 1rem;
+}
+
+</style>
 <body>
     
 <nav>
-    <span class="logo">ชื่อเว็บ</span>
+    <span class="logo">อู๊ดดดดดด</span>
     <div class="">
         <a href="#home">หน้าแรก</a>
         <a href="#about">เกี่ยวกับเรา</a>
@@ -19,7 +64,7 @@
 </nav>
 
 <div class="hero" id="home">
-    <h1>ยินดีต้อนรับสู่ (ชื่อเว็บไซต์)</h1>
+    <h1>ยินดีต้อนรับสู่ (น้อวเกิ้ล 49)</h1>
     <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Ut dicta quos quibusdam pariatur iste cumque laboriosam? Laudantium, non! Iure suscipit expedita maxime, exercitationem rem veritatis deleniti praesentium sunt magnam nam.</p>
     <a href="#services">ดูบริการของเรา</a>
 </div>
