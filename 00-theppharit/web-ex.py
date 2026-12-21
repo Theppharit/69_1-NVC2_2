@@ -12,7 +12,7 @@ PAGE = """
     <title>{{web_name}}</title>
 </head>
 
-<style>a
+<style>
 
 * {
     margin: 0;
